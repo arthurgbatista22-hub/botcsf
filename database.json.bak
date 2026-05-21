@@ -1,0 +1,41 @@
+{
+  "config": {
+    "1506770832322592960": {
+      "managerRoleId": null,
+      "scrimAdminRoleId": null,
+      "logsChannelId": "1506996265806991421",
+      "logsBanChannelId": "1506770832997744901",
+      "logsWarnChannelId": "1506994873503322112",
+      "logsKickChannelId": "1506770832997744902",
+      "transfersChannelId": null,
+      "scrimsChannelId": null,
+      "freeagentsChannelId": "1506770833450729584",
+      "scoutingChannelId": null,
+      "authorizedRoleIds": [],
+      "authorizedTeamRoleIds": [],
+      "antiSpam": true,
+      "antiRaid": false,
+      "spamLimit": 5,
+      "spamWindowMs": 5000,
+      "logsMuteChannelId": "1506770832997744903"
+    }
+  },
+  "users": {},
+  "contracts": {},
+  "free_agents": {
+    "1467653394373279797": {
+      "userId": "1467653394373279797",
+      "username": "mrgroovew",
+      "tag": "mrgroovew",
+      "position": "cb",
+      "platform": "cb",
+      "experience": "cb",
+      "date": "2026-05-21T12:40:14.651Z"
+    }
+  },
+  "scrims": {},
+  "scouting": {},
+  "reccos": {},
+  "friendlies": {},
+  "moderation": {}
+}
